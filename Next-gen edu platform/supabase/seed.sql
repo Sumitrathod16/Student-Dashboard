@@ -1,5 +1,7 @@
 -- Run this entire script in Supabase: Project → SQL Editor → New query → Run
 
+create extension if not exists "pgcrypto";
+
 create table if not exists public.courses (
   id uuid primary key default gen_random_uuid(),
   title text not null,
